@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Drink Vault | Premium Spirits Collection</title>
+   <link rel="stylesheet" type="text/css" href="mystyle.css"></link>
+</head>
+<body>
+    
+
+
+<div id="ageModal" class="modal">
+    <div class="modal-content">
+        <h2>Age Verification</h2>
+        <p>You must be 18+ to enter.</p>
+        <button onclick="enterSite()">I am 18+</button>
+        <button onclick="exitSite()">I am under 18</button>
+    </div>
+</div>
+
+<div id="mainContent" class="blur">
+   <section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Drink Vault</h1>
+        <p>Preserving Excellence. Pouring Heritage.</p>
+        <button onclick="scrollToCatalogue()">Enter the Vault</button>
+    </div>
+</section>
+<header>
+    <div class="basket">
+        🛒 Basket (<span id="cartCount">0</span>)
+    </div>
+
+    <div class="logo">
+        Drink Vault
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+
+        <div class="dropdown">
+            <span>Catalogue ▾</span>
+            <div class="dropdown-content">
+                <a onclick="filterSelection('wine')">Wine</a>
+                <a onclick="filterSelection('sparkling')">Sparkling Wine</a>
+                <a onclick="filterSelection('whiskey')">Whiskey</a>
+                <a onclick="filterSelection('brandy')">Brandy</a>
+                <a onclick="filterSelection('tequila')">Tequila</a>
+                <a onclick="filterSelection('all')">Show All</a>
+            </div>
+        </div>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="products" id="catalogue">
+    <div class="product wine">
+        <div class="image"><img src="images/wine/wine1.jpg" alt="product"></img></div>
+        <h3>Wine "Argiolas Turriga Isola dei Nuraghi Rosso IGT" red, dry 750ml</h3>
+        <p>42000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne1.png" alt="product"></div>
+        <h3>Champagne "Barons de Rothschild Blanc de Blancs" white, dry 750ml
+</h3>
+        <p>39900 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky1.jpg" alt="product"></div>
+        <h3>Whisky "The Balvenie" <p>12 Y.O. 700ml</p>
+</h3>
+        <p>42000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila1.jpg" alt="product"></img></div>
+        <h3>Tequila "La Cofradia Don Primo Anejo Cristalino" 750ml</h3>
+        <p>39000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+
+   
+    <div class="product brandy">
+        <div class="image"><img src="images/brandy/brandy1.png" alt="product"></div>
+        <h3>Brandy "Ararat. Nairi" <p>20 Y.O. 500ml</p></h3>
+        <p>36300 AMD </p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+ <div class="product wine">
+        <div class="image"><img src="images/wine/wine2.jpg" alt="product"></img></div>
+        <h3>Wine "Batar Agricola Querciabella" white, dry 750ml</h3>
+        <p>45500 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne2.png" alt="product"></div>
+        <h3>Champagne "Barons de Rothschild Brut" rose 750ml</h3>
+        <p>39900 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky2.jpg" alt="product"></div>
+        <h3>Whisky "Glenfiddich" <p>15 Y.O 1l </p></h3>
+        <p>57000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila2.jpg" alt="product"></img></div>
+        <h3>Tequila "La Cofradia Anejo" 750ml</h3>
+        <p>47000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product brandy">
+        <div class="image"><img src="images/brandy/brandy2.png" alt="product"></div>
+        <h3>Brandy "Tuff XO" 700ml</h3>
+        <p>40000 AMD </p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine3.png" alt="product"></img></div>
+        <h3>Wine "Zorah Yeraz" red, dry 750ml</h3>
+        <p>65000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne3.jpg" alt="product"></div>
+        <h3>Champagne "Ruinart Brut" 750ml</h3>
+        <p>45000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky3.jpg" alt="product"></div>
+        <h3>Whisky "Glenfiddich" <p>18 Y.O. 700ml </p></h3>
+        <p>65000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila3.png" alt="product"></img></div>
+        <h3>Tequila "Don Julio 1942 Primavera Reposado" 750ml</h3>
+        <p>70000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product brandy">
+        <div class="image"><img src="images/brandy/brandy3.png" alt="product"></div>
+        <h3>Brandy "Ararat. Charles Aznavour" 25 Y.O. 750ml</h3>
+        <p>100000 AMD </p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine4.webp" alt="product"></img></div>
+        <h3>Wine "Giuseppe Quintarelli Rosso del Bepi IGT 2016" red, dry 750ml</h3>
+        <p>79000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne4.jpg" alt="product"></div>
+        <h3>Champagne "Laurent-Perrier Cuvée Rose Brut" 750ml</h3>
+        <p>49900 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky4.png" alt="product"></div>
+        <h3>Whisky "The Macallan. Double Cask" <p>15 Y.O 700ml</p></h3>
+        <p>104500 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila4.png" alt="product"></img></div>
+        <h3>Tequila "Jose Cuervo De La Familia Extra Anejo Reserva" 700ml</h3>
+        <p>74000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product brandy">
+        <div class="image"><img src="images/brandy/brandy4.png" alt="product"></div>
+        <h3>Brandy "Ararat. Erebuni" 30 Y.O. 700ml</h3>
+        <p>330000 AMD </p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine5.jpg" alt="product"></img></div>
+        <h3>Wine "Tenuta Moraia Perpiero" red, dry 1.5l</h3>
+        <p>89000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne5.jpg" alt="product"></div>
+        <h3>Champagne "Ruinart Blanc De Blanc" white, dry 750ml</h3>
+        <p>65000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky5.jpg" alt="product"></div>
+        <h3>Whisky "Glenfiddich" <p>21 Y.O. 700ml</p></h3>
+        <p>130000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila5.png" alt="product"></img></div>
+        <h3>Tequila "Patron Anejo" 1.75l</h3>
+        <p>85000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product brandy">
+        <div class="image"><img src="images/brandy/brandy5.jpg" alt="product"></div>
+        <h3>Brandy "Ararat Erebuni" 50 Y.O. 750ml</h3>
+        <p>840000 AMD </p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine6.png" alt="product"></img></div>
+        <h3>Wine "Amarone della Valpolicella Classico Riserva Mater" red, dry 750ml</h3>
+        <p>105000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne6.jpg" alt="product"></div>
+        <h3>Champagne "Ruinart Rose" rose, dry 750ml</h3>
+        <p>65000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky6.jpg" alt="product"></div>
+        <h3>Whisky "The Balvenie" <p>21 Y.O. 700ml</p></h3>
+        <p>170000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila6.jpeg" alt="product"></img></div>
+        <h3>Tequila "Patron El Cielo Silver"  700ml</h3>
+        <p>99000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine7.jpg" alt="product"></img></div>
+        <h3>Wine "La Rioja Alta Gran Reserva 890" red, dry 750ml</h3>
+        <p>120000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne7.png" alt="product"></div>
+        <h3>Champagne "Laurent-Perrier Brut" 1.5l</h3>
+        <p>65000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky7.png" alt="product"></div>
+        <h3>Whisky "Glenfiddich Grand Cru" <p>23 Y.O. /with box/ 700ml</p></h3>
+        <p>179000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila7.png" alt="product"></img></div>
+        <h3>Tequila "1800 Milenio Extra Anejo"  700ml</h3>
+        <p>99000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine8.jpg" alt="product"></img></div>
+        <h3>Wine "Saint-Emilion Chateau Figeac 2013" red, dry 750ml</h3>
+        <p>140000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne8.jpg" alt="product"></div>
+        <h3>Champagne "Taittinger Comtes Blanc De Blanc" 750ml</h3>
+        <p>95000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky8.png" alt="product"></div>
+        <h3>Whiskey "Macallan Double Cask" <p>18 Y.O 700ml</p></h3>
+        <p>198000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila8.jpg" alt="product"></img></div>
+        <h3>Tequila "Don Julio 1942" 700ml</h3>
+        <p>105000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine9.png" alt="product"></img></div>
+        <h3>Wine "Giuseppe Quintarelli Amarone della Valpolicella Classico D.O.C.G." red, dry 750ml</h3>
+        <p>155000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne9.jpg" alt="product"></div>
+        <h3>Champagne "Taittinger Comtes Rose" 750ml</h3>
+        <p>134000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky9.png" alt="product"></div>
+        <h3>Whisky "Glenfiddich Grande Curonne" <p>26 Y.O. 700ml</p></h3>
+        <p>380000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila9.jpeg" alt="product"></img></div>
+        <h3>Tequila "Patron El Alto Reposado" 700ml</h3>
+        <p>150000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+     <div class="product wine">
+        <div class="image"><img src="images/wine/wine10.jpg" alt="product"></img></div>
+        <h3>Wine "Chateau Palmer Margaux Grand Cru Classe" red, dry 750ml</h3>
+        <p>210000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product sparkling">
+        <div class="image"><img src="images/champagne/champagne10.png" alt="product"></div>
+        <h3>Champagne "Dom Perignon Brut" 750ml</h3>
+        <p>135000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product whiskey">
+        <div class="image"><img src="images/whisky/whisky10.png" alt="product"></div>
+        <h3>Whisky "Glenfiddich" <p>30 Y.O 700ml</p></h3>
+        <p>650000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+    <div class="product tequila">
+        <div class="image"><img src="images/tequila/tequila10.png" alt="product"></img></div>
+        <h3>Tequila "Clase Azul Gold" 700ml</h3>
+        <p>289000 AMD</p>
+        <button onclick="addToCart(this)">Add to Basket</button>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you. Fill out the form below and we will get back to you promptly.</p>
+        <form id="contactForm">
+            <div class="form-row">
+                <input type="text" name="firstName" placeholder="First Name" required>
+                <input type="text" name="lastName" placeholder="Last Name" required>
+            </div>
+            <div class="form-row">
+                <input type="tel" name="mobile" placeholder="Mobile Number" required>
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="form-row">
+                <textarea name="comment" placeholder="Your Comment" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
